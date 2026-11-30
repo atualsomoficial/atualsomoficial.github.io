@@ -264,6 +264,99 @@ body.detail-open{overflow:hidden}
  .jenny-hero-slide.active .jenny-hero-image{transform:translate3d(0,3%,0) scale(.94)}
  .jenny-hero-slide.active:hover .jenny-hero-image{transform:translate3d(0,2%,35px) scale(1.01)}
 }
+
+/* Ajustes finais de responsividade mobile */
+@media (max-width: 650px) {
+  html, body { width:100%; max-width:100%; overflow-x:hidden; }
+  body { min-width:320px; }
+  *, *::before, *::after { box-sizing:border-box; }
+  img, video, iframe { max-width:100%; }
+  .wrap { width:calc(100% - 32px)!important; max-width:100%; }
+  header, main, section, footer { max-width:100%; }
+  .topline { height:auto; min-height:30px; padding:7px 12px; text-align:center; line-height:1.4; letter-spacing:.08em; }
+  .nav { width:calc(100% - 24px)!important; height:62px; gap:8px; }
+  .brand-logo { width:132px!important; height:52px!important; object-position:left center; }
+  .nav-actions { gap:7px; }
+  .nav-actions .iconbtn { padding:9px 10px; font-size:11px; white-space:nowrap; }
+  .menu-toggle { min-width:38px; justify-content:center; }
+  .hero, .catalog, .experience { overflow:hidden; }
+  .hero-grid { display:grid!important; grid-template-columns:minmax(0,1fr)!important; gap:8px!important; }
+  .hero-copy, .hero-product-copy { width:100%; max-width:100%; min-width:0; }
+  .hero-copy h1, .hero-product-copy h1 { max-width:100%; font-size:clamp(34px,10vw,43px)!important; line-height:1.04; letter-spacing:-1.8px!important; overflow-wrap:anywhere; }
+  .hero-copy p, .hero-product-copy p { max-width:100%; font-size:13px; line-height:1.65; }
+  .hero-buttons { gap:9px; }
+  .hero-buttons a, .hero-buttons button { max-width:100%; }
+  .hero-visual.showcase { width:100%; height:300px!important; min-width:0; }
+  .showcase-slide { min-width:100%; padding:5px 5px 68px!important; }
+  .showcase-card { width:100%; max-width:100%; height:225px!important; border-radius:18px; }
+  .showcase-orbit { width:190px; height:190px; }
+  .showcase-caption { left:8px; right:8px; bottom:8px; padding:9px 10px; gap:7px; }
+  .showcase-caption strong { font-size:12px; }
+  .showcase-caption small { font-size:9px; }
+  .showcase-controls button { width:28px; height:28px; }
+  .hero-full-slide { grid-template-columns:minmax(0,1fr)!important; min-width:100%; width:100%; gap:0!important; padding:0 0 55px!important; }
+  .hero-product-stage { width:100%; height:235px!important; min-width:0; }
+  .hero-product-copy { padding:8px 0 0!important; }
+  .showcase-product { max-width:100%; width:100%; max-height:225px!important; }
+  .jenny-hero-slide { width:100%; min-height:390px!important; height:auto; border-radius:18px; overflow:hidden!important; }
+  .jenny-hero-stage { width:100%; height:390px!important; min-width:0; justify-content:center!important; align-items:flex-end!important; overflow:hidden!important; }
+  .jenny-hero-copy { left:5%!important; right:5%!important; top:7%!important; width:90%!important; max-width:none!important; padding:0!important; transform:none!important; }
+  .jenny-hero-copy h1 { font-size:clamp(27px,8vw,34px)!important; line-height:1.08; letter-spacing:-1.4px!important; }
+  .jenny-hero-copy p { max-width:100%!important; width:100%; font-size:11px!important; line-height:1.5!important; }
+  .jenny-hero-image { position:relative; width:100%!important; height:72%!important; max-height:285px!important; object-fit:contain!important; object-position:center bottom!important; transform:none!important; }
+  .jenny-hero-slide.active .jenny-hero-image,
+  .jenny-hero-slide:hover .jenny-hero-image,
+  .jenny-hero-slide.active:hover .jenny-hero-image { transform:none!important; }
+  .jenny-hero-slide .hero-carousel-controls { left:10px!important; bottom:9px!important; }
+  section { padding:42px 0; }
+  .section-head { width:100%; gap:12px; }
+  .section-head h2 { font-size:27px; line-height:1.12; letter-spacing:-1px; }
+  .section-head p { max-width:100%; }
+  .categories { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .category { min-width:0; overflow-wrap:anywhere; }
+  .shop-layout { grid-template-columns:minmax(0,1fr)!important; gap:14px!important; }
+  .category-sidebar { max-width:100%; }
+  .catalog-results { width:100%; min-width:0; }
+  .results-top { flex-wrap:wrap; align-items:center; }
+  .sort-control { max-width:100%; }
+  .sort-control select { max-width:100%; }
+  .catalog .products, .products { grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:9px!important; }
+  .product { min-width:0; }
+  .product-info { min-width:0; padding:10px!important; }
+  .product h3, .product-desc { overflow-wrap:anywhere; }
+  .product-bottom { align-items:flex-start; flex-wrap:wrap; }
+  .product-price-top { flex-wrap:wrap; }
+  .feature-box { width:100%; padding:20px!important; gap:12px; }
+  .feature-mark { white-space:normal; overflow-wrap:anywhere; }
+  .footer-grid { display:block; }
+  .footer-links { flex-wrap:wrap; gap:12px; }
+  .copyright { display:block; line-height:1.8; }
+  .product-detail-panel { width:100vw!important; max-width:100vw!important; right:0; padding:16px 14px 25px!important; }
+  .detail-product-top { grid-template-columns:minmax(0,1fr)!important; gap:12px!important; }
+  .detail-product-image { width:100%; height:190px!important; }
+  .detail-product-intro, .detail-section { min-width:0; }
+  .detail-spec-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .experience { padding:42px 0; }
+  .experience-grid { grid-template-columns:minmax(0,1fr)!important; }
+  .experience-card { min-width:0; padding:19px; }
+  .experience-modal { padding:8px!important; align-items:center; }
+  .experience-dialog { width:100%!important; max-width:100%; max-height:92dvh!important; padding:15px!important; border-radius:16px; }
+  .experience-dialog-head { gap:9px; }
+  .experience-dialog-head h3 { font-size:21px; }
+  .lab-controls, .planner-fields { grid-template-columns:minmax(0,1fr)!important; }
+  .jenny-launch { right:12px!important; bottom:12px!important; padding:7px 11px 7px 7px; gap:7px; }
+  .jenny-avatar { width:36px; height:36px; flex-basis:36px; }
+  .jenny-window { right:10px!important; left:10px!important; bottom:76px!important; width:auto!important; max-width:none!important; height:min(520px,calc(100dvh - 100px))!important; }
+}
+@media (max-width: 380px) {
+  .brand-logo { width:112px!important; }
+  .nav-actions .iconbtn { padding:8px!important; font-size:10px; }
+  .catalog .products, .products { grid-template-columns:minmax(0,1fr)!important; }
+  .product-image { height:190px; }
+  .hero-copy h1, .hero-product-copy h1 { font-size:33px!important; }
+  .jenny-hero-copy p { max-width:100%!important; }
+}
+
 </style>
 </head>
 <body>
