@@ -114,7 +114,7 @@ footer{border-top:1px solid var(--line);background:#050d18;padding:40px 0 25px}.
 
 /* Carrossel completo: texto e produto fazem parte do mesmo slide */
 .hero{padding:55px 0 48px;overflow:hidden}
-.hero-carousel{position:relative;overflow:visible;perspective:1200px}
+.hero-carousel{position:relative;overflow:hidden;perspective:1200px;padding-bottom:36px;margin-bottom:-36px}
 .hero-carousel-track{display:flex;transition:transform .85s cubic-bezier(.22,.75,.2,1);will-change:transform}
 .hero-full-slide{flex:0 0 100%;width:100%;min-width:100%;min-height:480px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:25px;position:relative}
 .hero-product-copy{position:relative;z-index:2;padding:25px 0 65px;max-width:540px}
@@ -233,10 +233,10 @@ body.detail-open{overflow:hidden}
 /* Enquadramento da Jenny: rosto inteiro visível e apenas a ponta da guitarra ultrapassa o slide */
 .jenny-hero-slide{perspective:1100px;overflow:visible;z-index:2}
 .jenny-hero-stage{perspective:1100px;transform-style:preserve-3d;overflow:visible}
-.jenny-hero-image{position:relative;z-index:4;width:66%;height:100%;max-height:none;object-fit:contain;object-position:center bottom;transform:translate3d(5%,0,55px) scale(1.03) rotateY(-3deg);transform-origin:70% 82%;filter:drop-shadow(0 25px 22px rgba(0,0,0,.42)) drop-shadow(0 0 18px rgba(38,151,255,.18));transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .7s}
-.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(5%,0,62px) scale(1.035) rotateY(-3deg)}
+.jenny-hero-image{position:relative;z-index:4;width:66%;height:100%;max-height:none;object-fit:contain;object-position:center bottom;transform:translate3d(5%,-4%,55px) scale(1.03) rotateY(-3deg);transform-origin:70% 82%;filter:drop-shadow(0 25px 22px rgba(0,0,0,.42)) drop-shadow(0 0 18px rgba(38,151,255,.18));transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .7s}
+.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(5%,-4%,62px) scale(1.035) rotateY(-3deg)}
 .jenny-hero-copy{z-index:5}
-@media(max-width:650px){.jenny-hero-image{width:100%;height:74%;max-height:none;transform:translate3d(0,1%,30px) scale(1.01);transform-origin:50% 90%}.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(0,1%,38px) scale(1.03)}}
+@media(max-width:650px){.hero-carousel{padding-bottom:22px;margin-bottom:-22px}.jenny-hero-image{width:100%;height:74%;max-height:none;transform:translate3d(0,-2%,30px) scale(1.01);transform-origin:50% 90%}.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(0,-2%,38px) scale(1.03)}}
 </style>
 </head>
 <body>
