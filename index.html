@@ -237,6 +237,17 @@ body.detail-open{overflow:hidden}
 .jenny-hero-slide.active .jenny-hero-image{transform:translate3d(5%,-4%,62px) scale(1.035) rotateY(-3deg)}
 .jenny-hero-copy{z-index:5}
 @media(max-width:650px){.hero-carousel{padding-bottom:22px;margin-bottom:-22px}.jenny-hero-image{width:100%;height:74%;max-height:none;transform:translate3d(0,-2%,30px) scale(1.01);transform-origin:50% 90%}.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(0,-2%,38px) scale(1.03)}}
+
+/* A Jenny só ultrapassa a moldura quando o cursor está sobre o slide */
+.jenny-hero-slide{overflow:hidden;z-index:1}
+.jenny-hero-stage{overflow:hidden}
+.jenny-hero-image{transform:translate3d(5%,0,0) scale(1) rotateY(0deg)}
+.jenny-hero-slide:hover{overflow:visible;z-index:8}
+.jenny-hero-slide:hover .jenny-hero-stage{overflow:visible}
+.jenny-hero-slide:hover .jenny-hero-image{transform:translate3d(5%,0,85px) scale(1.09) rotateY(-3deg);transform-origin:70% 82%}
+@media(max-width:650px){
+ .jenny-hero-slide:hover .jenny-hero-image{transform:translate3d(0,0,35px) scale(1.04)}
+}
 </style>
 </head>
 <body>
