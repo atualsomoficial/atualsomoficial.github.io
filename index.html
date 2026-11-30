@@ -248,6 +248,14 @@ body.detail-open{overflow:hidden}
 @media(max-width:650px){
  .jenny-hero-slide:hover .jenny-hero-image{transform:translate3d(0,0,35px) scale(1.04)}
 }
+
+/* Reserva espaço acima da cabeça no enquadramento normal */
+.jenny-hero-image{transform:translate3d(5%,0,0) scale(.94);transform-origin:70% 100%}
+.jenny-hero-slide:hover .jenny-hero-image{transform:translate3d(5%,0,85px) scale(1.06) rotateY(-3deg);transform-origin:70% 100%}
+@media(max-width:650px){
+ .jenny-hero-image{transform:translate3d(0,0,0) scale(.96);transform-origin:50% 100%}
+ .jenny-hero-slide:hover .jenny-hero-image{transform:translate3d(0,0,35px) scale(1.02)}
+}
 </style>
 </head>
 <body>
