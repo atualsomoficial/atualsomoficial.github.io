@@ -256,6 +256,14 @@ body.detail-open{overflow:hidden}
  .jenny-hero-image{transform:translate3d(0,0,0) scale(.96);transform-origin:50% 100%}
  .jenny-hero-slide:hover .jenny-hero-image{transform:translate3d(0,0,35px) scale(1.02)}
 }
+
+/* Corrige o corte superior: desce a imagem também no estado ativo */
+.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(5%,5%,0) scale(.94) rotateY(0deg);transform-origin:70% 100%}
+.jenny-hero-slide.active:hover .jenny-hero-image{transform:translate3d(5%,3%,85px) scale(1.04) rotateY(-3deg);transform-origin:70% 100%}
+@media(max-width:650px){
+ .jenny-hero-slide.active .jenny-hero-image{transform:translate3d(0,3%,0) scale(.94)}
+ .jenny-hero-slide.active:hover .jenny-hero-image{transform:translate3d(0,2%,35px) scale(1.01)}
+}
 </style>
 </head>
 <body>
