@@ -229,6 +229,14 @@ body.detail-open{overflow:hidden}
 .jenny-hero-copy .primary{font-size:12px;letter-spacing:.5px}
 .jenny-hero-image{width:62%;height:98%;max-height:530px;object-position:center bottom}
 @media(max-width:650px){.jenny-hero-stage{height:430px;align-items:flex-end}.jenny-hero-copy{left:5%;top:8%;transform:none;width:90%;max-width:none;padding:0}.jenny-hero-copy h1{font-size:32px;letter-spacing:-1.8px;margin:12px 0}.jenny-hero-copy p{font-size:11px;max-width:75%;line-height:1.5;margin-bottom:12px}.jenny-hero-copy .primary{padding:10px 13px;font-size:10px}.jenny-hero-image{width:100%;height:70%;max-height:310px;object-position:center bottom}}
+
+/* Efeito de profundidade: Jenny e guitarra avançam em direção ao visitante */
+.jenny-hero-slide{perspective:900px;overflow:hidden}
+.jenny-hero-stage{perspective:900px;transform-style:preserve-3d;overflow:visible}
+.jenny-hero-image{position:relative;z-index:4;width:72%;height:112%;max-height:none;object-fit:contain;object-position:center bottom;transform:translate3d(5%,2%,115px) scale(1.12) rotateY(-5deg);transform-origin:70% 78%;filter:drop-shadow(0 32px 24px rgba(0,0,0,.48)) drop-shadow(0 0 22px rgba(38,151,255,.22));transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .7s}
+.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(5%,2%,145px) scale(1.16) rotateY(-5deg)}
+.jenny-hero-copy{z-index:5}
+@media(max-width:650px){.jenny-hero-image{width:108%;height:78%;max-height:none;transform:translate3d(0,3%,75px) scale(1.08);transform-origin:50% 90%}.jenny-hero-slide.active .jenny-hero-image{transform:translate3d(0,3%,95px) scale(1.1)}}
 </style>
 </head>
 <body>
