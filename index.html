@@ -211,6 +211,16 @@ body.detail-open{overflow:hidden}
 .planner-actions button:hover{background:rgba(17,119,205,.3)}
 @media(max-width:760px){.experience-grid{grid-template-columns:1fr}.experience-card{min-height:180px}.experience-symbol{margin:17px 0 13px}.experience-head{display:block}.experience-head p{margin-top:12px}.experience-dialog{padding:19px}}
 @media(max-width:480px){.lab-controls,.planner-fields{grid-template-columns:1fr}.lab-flow{gap:6px}.lab-node{min-width:86px;padding:11px 7px}.lab-node strong{font-size:9px}.lab-arrow{font-size:14px}}
+
+/* Jenny: slide solo em destaque */
+.jenny-hero-slide{display:block!important;min-height:540px!important;padding:0!important;overflow:hidden;border-radius:28px;background:radial-gradient(ellipse at 75% 48%,rgba(18,128,255,.45),transparent 48%),radial-gradient(ellipse at 28% 80%,rgba(0,80,255,.22),transparent 48%),linear-gradient(135deg,#06152f 0%,#092b63 48%,#031026 100%);border:1px solid rgba(75,183,255,.22);box-shadow:0 25px 70px rgba(0,0,0,.25)}
+.jenny-hero-stage{height:540px;position:relative;display:flex;justify-content:center;align-items:flex-end;isolation:isolate;overflow:hidden}
+.jenny-hero-stage:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 75%,rgba(34,144,255,.3),transparent 60%);z-index:-1}
+.jenny-hero-glow{position:absolute;width:420px;height:420px;bottom:-60px;border-radius:50%;background:radial-gradient(circle,rgba(45,159,255,.26),rgba(27,89,194,.08) 55%,transparent 72%);box-shadow:0 0 100px rgba(17,111,255,.16)}
+.jenny-hero-lines{position:absolute;inset:0;opacity:.18;background:linear-gradient(90deg,transparent 0 9%,rgba(74,173,255,.12) 9.2% 9.5%,transparent 9.7% 22%,rgba(74,173,255,.08) 22.2% 22.5%,transparent 22.7% 76%,rgba(74,173,255,.1) 76.2% 76.5%,transparent 76.7%);mask-image:linear-gradient(180deg,transparent,#000 20% 80%,transparent)}
+.jenny-hero-image{position:relative;z-index:2;height:96%;max-height:530px;width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 25px 28px rgba(0,0,0,.36));}
+.jenny-hero-slide .hero-carousel-controls{left:18px;bottom:18px}
+@media(max-width:650px){.jenny-hero-slide{min-height:400px!important;border-radius:20px}.jenny-hero-stage{height:400px}.jenny-hero-image{height:98%;max-height:390px}.jenny-hero-glow{width:280px;height:280px;bottom:-45px}.jenny-hero-slide .hero-carousel-controls{left:12px;bottom:10px}}
 </style>
 </head>
 <body>
@@ -226,7 +236,10 @@ body.detail-open{overflow:hidden}
 <section class="hero" id="inicio"><div class="wrap">
  <div class="hero-carousel" id="showcase">
   <div class="hero-carousel-track" id="showcaseTrack">
-   <article class="hero-full-slide active">
+   <article class="hero-full-slide jenny-hero-slide active" aria-label="Jenny Atual Som">
+    <div class="jenny-hero-stage"><div class="jenny-hero-glow"></div><div class="jenny-hero-lines" aria-hidden="true"></div><img class="jenny-hero-image" src="https://raw.githubusercontent.com/atualsomoficial/atualsomoficial.github.io/main/Guitarrista%20em%20Salto%20Din%C3%A2mico.png" alt="Jenny, personagem da Atual Som, apresentando sua guitarra"></div>
+   </article>
+   <article class="hero-full-slide">
     <div class="hero-product-copy"><span class="eyebrow">DESTAQUE ATUAL SOM • MICROFONES</span><h1>Microfone<br><span class="gradient">profissional sem fio</span></h1><p>Sistema sem fio para dar liberdade e mobilidade em apresentações, igrejas e eventos. Consulte modelos, disponibilidade e condições.</p><a class="primary" href="#catalogo">Ver produtos <span>↗</span></a></div>
     <div class="hero-product-stage"><div class="product-aura"></div><img class="showcase-product" src="https://cdn11.bigcommerce.com/s-7659a/images/stencil/1280x1280/products/45667/160111/1a257ed9e4d5455e83bc64a580f2e99b__75224.1736892672.png?c=2" alt="Microfone profissional sem fio de exemplo"></div>
    </article>
@@ -241,13 +254,9 @@ body.detail-open{overflow:hidden}
    <article class="hero-full-slide">
     <div class="hero-product-copy"><span class="eyebrow">DESTAQUE ATUAL SOM • INSTRUMENTOS</span><h1>Teclado<br><span class="gradient">musical</span></h1><p>Explore timbres e recursos para acompanhar apresentações, ensaios e momentos de criação musical.</p><a class="primary" href="#catalogo">Ver produtos <span>↗</span></a></div>
     <div class="hero-product-stage"><div class="product-aura"></div><img class="showcase-product" src="https://www.samash.com/media/catalog/product/c/c/ccts400xx_3.jpg?bg-color=255%2C255%2C255&canvas=1200%3A1200&fit=bounds&height=1200&optimize=medium&width=1200" alt="Teclado musical de exemplo"></div>
-   <article class="hero-full-slide">
-    <div class="hero-product-copy"><span class="eyebrow">DESTAQUE ATUAL SOM • INSTRUMENTOS</span><h1>Guitarra<br><span class="gradient">SX em destaque</span></h1><p>Explore instrumentos e acessórios para levar sua música ainda mais longe. Conheça nosso catálogo.</p><a class="primary" href="#catalogo">Ver produtos <span>↗</span></a></div>
-    <div class="hero-product-stage"><div class="product-aura"></div><img class="showcase-product" src="https://raw.githubusercontent.com/atualsomoficial/atualsomoficial.github.io/main/Guitarrista%20em%20Salto%20Din%C3%A2mico.png" alt="Jenny apresentando uma guitarra"></div>
-   </article>
    </article>
   </div>
-  <div class="hero-carousel-controls"><button type="button" id="showcasePrev" aria-label="Produto anterior">‹</button><div class="showcase-pagination" id="showcasePagination"><button class="active" aria-label="Produto 1"></button><button aria-label="Produto 2"></button><button aria-label="Produto 3"></button><button aria-label="Produto 4"></button><button aria-label="Produto 5"></button></div><button type="button" id="showcaseNext" aria-label="Próximo produto">›</button></div>
+  <div class="hero-carousel-controls"><button type="button" id="showcasePrev" aria-label="Produto anterior">‹</button><div class="showcase-pagination" id="showcasePagination"><button class="active" aria-label="Jenny"></button><button aria-label="Produto 2"></button><button aria-label="Produto 3"></button><button aria-label="Produto 4"></button><button aria-label="Produto 5"></button></div><button type="button" id="showcaseNext" aria-label="Próximo produto">›</button></div>
  </div>
  </div></section>
 <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><span class="trust-icon">◈</span><span><strong>Áudio profissional</strong>Equipamentos para sua estrutura</span></div><div class="trust-item"><span class="trust-icon">♫</span><span><strong>Universo musical</strong>Instrumentos para cada estilo</span></div><div class="trust-item"><span class="trust-icon">✧</span><span><strong>Atendimento próximo</strong>Ajuda para escolher melhor</span></div></div></div>
