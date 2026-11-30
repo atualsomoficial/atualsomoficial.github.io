@@ -221,6 +221,14 @@ body.detail-open{overflow:hidden}
 .jenny-hero-image{position:relative;z-index:2;height:96%;max-height:530px;width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 25px 28px rgba(0,0,0,.36));}
 .jenny-hero-slide .hero-carousel-controls{left:18px;bottom:18px}
 @media(max-width:650px){.jenny-hero-slide{min-height:400px!important;border-radius:20px}.jenny-hero-stage{height:400px}.jenny-hero-image{height:98%;max-height:390px}.jenny-hero-glow{width:280px;height:280px;bottom:-45px}.jenny-hero-slide .hero-carousel-controls{left:12px;bottom:10px}}
+
+.jenny-hero-stage{justify-content:flex-end}
+.jenny-hero-copy{position:absolute;z-index:3;left:7%;top:50%;transform:translateY(-50%);width:43%;max-width:470px;padding:15px 0}
+.jenny-hero-copy h1{font-size:clamp(34px,4.2vw,58px);letter-spacing:-2.7px;line-height:1.05;margin:18px 0}
+.jenny-hero-copy p{color:#c1d9f3;font-size:14px;line-height:1.75;max-width:390px;margin-bottom:25px}
+.jenny-hero-copy .primary{font-size:12px;letter-spacing:.5px}
+.jenny-hero-image{width:62%;height:98%;max-height:530px;object-position:center bottom}
+@media(max-width:650px){.jenny-hero-stage{height:430px;align-items:flex-end}.jenny-hero-copy{left:5%;top:8%;transform:none;width:90%;max-width:none;padding:0}.jenny-hero-copy h1{font-size:32px;letter-spacing:-1.8px;margin:12px 0}.jenny-hero-copy p{font-size:11px;max-width:75%;line-height:1.5;margin-bottom:12px}.jenny-hero-copy .primary{padding:10px 13px;font-size:10px}.jenny-hero-image{width:100%;height:70%;max-height:310px;object-position:center bottom}}
 </style>
 </head>
 <body>
@@ -236,8 +244,8 @@ body.detail-open{overflow:hidden}
 <section class="hero" id="inicio"><div class="wrap">
  <div class="hero-carousel" id="showcase">
   <div class="hero-carousel-track" id="showcaseTrack">
-   <article class="hero-full-slide jenny-hero-slide active" aria-label="Jenny Atual Som">
-    <div class="jenny-hero-stage"><div class="jenny-hero-glow"></div><div class="jenny-hero-lines" aria-hidden="true"></div><img class="jenny-hero-image" src="https://raw.githubusercontent.com/atualsomoficial/atualsomoficial.github.io/main/Guitarrista%20em%20Salto%20Din%C3%A2mico.png" alt="Jenny, personagem da Atual Som, apresentando sua guitarra"></div>
+   <article class="hero-full-slide jenny-hero-slide active" aria-label="Guitarra Strato HSH SX SST62">
+    <div class="jenny-hero-stage"><div class="jenny-hero-glow"></div><div class="jenny-hero-lines" aria-hidden="true"></div><div class="jenny-hero-copy"><span class="eyebrow">DESTAQUE ATUAL SOM • GUITARRAS</span><h1>Guitarra Strato<br><span class="gradient">HSH SX SST62</span></h1><p>Uma guitarra versátil para explorar seu som e levar sua música ainda mais longe.</p><a class="primary" href="#catalogo">ADQUIRA A SUA <span>↗</span></a></div><img class="jenny-hero-image" src="https://raw.githubusercontent.com/atualsomoficial/atualsomoficial.github.io/main/Guitarrista%20em%20Salto%20Din%C3%A2mico.png" alt="Jenny apresentando a guitarra Strato HSH SX SST62"></div>
    </article>
    <article class="hero-full-slide">
     <div class="hero-product-copy"><span class="eyebrow">DESTAQUE ATUAL SOM • MICROFONES</span><h1>Microfone<br><span class="gradient">profissional sem fio</span></h1><p>Sistema sem fio para dar liberdade e mobilidade em apresentações, igrejas e eventos. Consulte modelos, disponibilidade e condições.</p><a class="primary" href="#catalogo">Ver produtos <span>↗</span></a></div>
